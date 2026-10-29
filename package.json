@@ -1,0 +1,21 @@
+{
+  "name": "jarvis-voice",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c green,cyan \"npm:dev -w server\" \"npm:dev -w client\"",
+    "setup": "tsx scripts/setup-notion.ts",
+    "test": "npm run test -w server",
+    "typecheck": "tsc --noEmit -p server && tsc --noEmit -p client",
+    "build": "npm run build -w client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
