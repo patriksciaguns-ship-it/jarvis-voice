@@ -51,3 +51,10 @@ ruvector.db
 *.db-shm
 *.db-wal
 .claude/settings.local.json
+
+# Added during Mac migration
+data/
+*.db
+*.sqlite
+*.sqlite3
+._*
